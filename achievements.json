@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-29T00:59:31.154Z",
+ "updated": "2026-11-29T08:08:05.589Z",
  "login": "AnanaxLP",
- "unlocked": 50,
+ "unlocked": 49,
  "total": 134,
  "achievementsUnlocked": 22,
  "achievementsTotal": 35,
@@ -22,19 +22,19 @@
   "forks": 0,
   "maxRepoStars": 1,
   "foreignRepos": 6,
-  "commits": 388,
-  "nightCommits": 32,
+  "commits": 372,
+  "nightCommits": 23,
   "earlyCommits": 1,
-  "weekendCommits": 98,
+  "weekendCommits": 95,
   "aiCommits": 105,
-  "linesAdded": 335321,
-  "linesDeleted": 19059,
-  "handLines": 118996,
+  "linesAdded": 281111,
+  "linesDeleted": 16647,
+  "handLines": 64786,
   "unicornCommits": 0,
   "christmasCommits": 0,
   "newYearCommits": 0,
-  "languages": 16,
-  "topLanguageLines": 233903,
+  "languages": 15,
+  "topLanguageLines": 230007,
   "maxCommitsPerDay": 34,
   "activeDays": 132,
   "longestStreak": 14,
@@ -79,7 +79,7 @@
    "unit": "commits",
    "format": null,
    "description": "Total commits you authored",
-   "value": 388,
+   "value": 372,
    "tiers": [
     10,
     100,
@@ -91,7 +91,7 @@
    "level": 2,
    "next": 500,
    "maxed": false,
-   "progress": 0.776
+   "progress": 0.744
   },
   {
    "id": "streak-keeper",
@@ -214,7 +214,7 @@
    "unit": "night commits",
    "format": null,
    "description": "Commits between 0:00 and 5:00",
-   "value": 32,
+   "value": 23,
    "tiers": [
     50,
     250,
@@ -223,7 +223,7 @@
    "level": 0,
    "next": 50,
    "maxed": false,
-   "progress": 0.64
+   "progress": 0.46
   },
   {
    "id": "early-bird",
@@ -296,7 +296,7 @@
    "unit": "weekend commits",
    "format": null,
    "description": "Commits on Saturdays and Sundays",
-   "value": 98,
+   "value": 95,
    "tiers": [
     25,
     100,
@@ -306,7 +306,7 @@
    "level": 1,
    "next": 100,
    "maxed": false,
-   "progress": 0.98
+   "progress": 0.95
   },
   {
    "id": "commit-storm",
@@ -765,7 +765,7 @@
    "unit": "lines",
    "format": null,
    "description": "Lines of code you added",
-   "value": 335321,
+   "value": 281111,
    "tiers": [
     1000,
     10000,
@@ -779,7 +779,7 @@
    "level": 4,
    "next": 500000,
    "maxed": false,
-   "progress": 0.670642
+   "progress": 0.562222
   },
   {
    "id": "refactorer",
@@ -811,7 +811,7 @@
    "unit": "lines",
    "format": null,
    "description": "Lines of code you deleted",
-   "value": 19059,
+   "value": 16647,
    "tiers": [
     1000,
     5000,
@@ -824,7 +824,7 @@
    "level": 3,
    "next": 50000,
    "maxed": false,
-   "progress": 0.38118
+   "progress": 0.33294
   },
   {
    "id": "polyglot",
@@ -856,7 +856,7 @@
    "unit": "languages",
    "format": null,
    "description": "Different languages across your repos",
-   "value": 16,
+   "value": 15,
    "tiers": [
     3,
     5,
@@ -868,7 +868,7 @@
    "level": 4,
    "next": 20,
    "maxed": false,
-   "progress": 0.8
+   "progress": 0.75
   },
   {
    "id": "deep-diver",
@@ -901,7 +901,7 @@
    "unit": "lines",
    "format": null,
    "description": "Estimated lines in your biggest language",
-   "value": 233903,
+   "value": 230007,
    "tiers": [
     10000,
     50000,
@@ -911,7 +911,7 @@
    "level": 3,
    "next": 250000,
    "maxed": false,
-   "progress": 0.935612
+   "progress": 0.920028
   },
   {
    "id": "repo-builder",
@@ -990,7 +990,7 @@
    "unit": "lines",
    "format": null,
    "description": "Lines you wrote yourself, without AI co-author",
-   "value": 118996,
+   "value": 64786,
    "tiers": [
     10000,
     50000,
@@ -999,10 +999,10 @@
     500000,
     1000000
    ],
-   "level": 3,
-   "next": 250000,
+   "level": 2,
+   "next": 100000,
    "maxed": false,
-   "progress": 0.475984
+   "progress": 0.64786
   },
   {
    "id": "pair-programmer",
@@ -1494,14 +1494,14 @@
    "unit": "languages",
    "format": null,
    "description": "Code in 50 different languages",
-   "value": 16,
+   "value": 15,
    "tiers": [
     50
    ],
    "level": 0,
    "next": 50,
    "maxed": false,
-   "progress": 0.32
+   "progress": 0.3
   },
   {
    "id": "grandmaster",
