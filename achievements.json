@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T15:37:58.090Z",
+ "updated": "2026-12-05T04:02:41.358Z",
  "login": "AnanaxLP",
- "unlocked": 51,
+ "unlocked": 50,
  "total": 134,
  "achievementsUnlocked": 22,
  "achievementsTotal": 35,
@@ -22,10 +22,10 @@
   "forks": 0,
   "maxRepoStars": 1,
   "foreignRepos": 7,
-  "commits": 393,
+  "commits": 391,
   "nightCommits": 32,
   "earlyCommits": 1,
-  "weekendCommits": 100,
+  "weekendCommits": 99,
   "aiCommits": 105,
   "linesAdded": 342442,
   "linesDeleted": 19921,
@@ -79,7 +79,7 @@
    "unit": "commits",
    "format": null,
    "description": "Total commits you authored",
-   "value": 393,
+   "value": 391,
    "tiers": [
     10,
     100,
@@ -91,7 +91,7 @@
    "level": 2,
    "next": 500,
    "maxed": false,
-   "progress": 0.786
+   "progress": 0.782
   },
   {
    "id": "streak-keeper",
@@ -296,17 +296,17 @@
    "unit": "weekend commits",
    "format": null,
    "description": "Commits on Saturdays and Sundays",
-   "value": 100,
+   "value": 99,
    "tiers": [
     25,
     100,
     300,
     500
    ],
-   "level": 2,
-   "next": 300,
+   "level": 1,
+   "next": 100,
    "maxed": false,
-   "progress": 0.3333333333333333
+   "progress": 0.99
   },
   {
    "id": "commit-storm",
