@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T02:35:43.321Z",
+ "updated": "2026-12-15T22:53:56.142Z",
  "login": "AnanaxLP",
- "unlocked": 49,
+ "unlocked": 52,
  "total": 134,
  "achievementsUnlocked": 22,
  "achievementsTotal": 35,
@@ -16,30 +16,30 @@
  "metrics": {
   "followers": 1,
   "issuesClosed": 9,
-  "prsMerged": 72,
+  "prsMerged": 73,
   "ownRepos": 5,
   "stars": 1,
   "forks": 0,
   "maxRepoStars": 1,
   "foreignRepos": 7,
-  "commits": 364,
-  "nightCommits": 32,
-  "earlyCommits": 1,
-  "weekendCommits": 96,
-  "aiCommits": 98,
-  "linesAdded": 325740,
-  "linesDeleted": 17869,
-  "handLines": 114801,
+  "commits": 450,
+  "nightCommits": 45,
+  "earlyCommits": 3,
+  "weekendCommits": 101,
+  "aiCommits": 126,
+  "linesAdded": 433077,
+  "linesDeleted": 23130,
+  "handLines": 158340,
   "unicornCommits": 0,
   "christmasCommits": 0,
   "newYearCommits": 0,
   "languages": 16,
-  "topLanguageLines": 235589,
+  "topLanguageLines": 311714,
   "maxCommitsPerDay": 34,
-  "activeDays": 139,
-  "longestStreak": 13,
+  "activeDays": 143,
+  "longestStreak": 14,
   "reviews": 22,
-  "foreignMergedPRs": 65,
+  "foreignMergedPRs": 66,
   "monsterPRs": 28,
   "cleanSweeps": 3,
   "quickdraws": 25,
@@ -79,7 +79,7 @@
    "unit": "commits",
    "format": null,
    "description": "Total commits you authored",
-   "value": 364,
+   "value": 450,
    "tiers": [
     10,
     100,
@@ -91,7 +91,7 @@
    "level": 2,
    "next": 500,
    "maxed": false,
-   "progress": 0.728
+   "progress": 0.9
   },
   {
    "id": "streak-keeper",
@@ -124,7 +124,7 @@
    "unit": "days",
    "format": null,
    "description": "Longest streak of consecutive active days",
-   "value": 13,
+   "value": 14,
    "tiers": [
     3,
     7,
@@ -134,10 +134,10 @@
     100,
     365
    ],
-   "level": 2,
-   "next": 14,
+   "level": 3,
+   "next": 30,
    "maxed": false,
-   "progress": 0.9285714285714286
+   "progress": 0.4666666666666667
   },
   {
    "id": "daily-grinder",
@@ -171,7 +171,7 @@
    "unit": "active days",
    "format": null,
    "description": "Days with at least one contribution",
-   "value": 139,
+   "value": 143,
    "tiers": [
     25,
     100,
@@ -182,7 +182,7 @@
    "level": 2,
    "next": 250,
    "maxed": false,
-   "progress": 0.556
+   "progress": 0.572
   },
   {
    "id": "night-owl",
@@ -214,7 +214,7 @@
    "unit": "night commits",
    "format": null,
    "description": "Commits between 0:00 and 5:00",
-   "value": 32,
+   "value": 45,
    "tiers": [
     50,
     250,
@@ -223,7 +223,7 @@
    "level": 0,
    "next": 50,
    "maxed": false,
-   "progress": 0.64
+   "progress": 0.9
   },
   {
    "id": "early-bird",
@@ -255,7 +255,7 @@
    "unit": "early commits",
    "format": null,
    "description": "Commits between 5:00 and 8:00",
-   "value": 1,
+   "value": 3,
    "tiers": [
     50,
     250,
@@ -264,7 +264,7 @@
    "level": 0,
    "next": 50,
    "maxed": false,
-   "progress": 0.02
+   "progress": 0.06
   },
   {
    "id": "weekend-warrior",
@@ -296,17 +296,17 @@
    "unit": "weekend commits",
    "format": null,
    "description": "Commits on Saturdays and Sundays",
-   "value": 96,
+   "value": 101,
    "tiers": [
     25,
     100,
     300,
     500
    ],
-   "level": 1,
-   "next": 100,
+   "level": 2,
+   "next": 300,
    "maxed": false,
-   "progress": 0.96
+   "progress": 0.33666666666666667
   },
   {
    "id": "commit-storm",
@@ -380,7 +380,7 @@
    "unit": "merged PRs",
    "format": null,
    "description": "Merged pull requests",
-   "value": 72,
+   "value": 73,
    "tiers": [
     1,
     10,
@@ -391,7 +391,7 @@
    "level": 3,
    "next": 200,
    "maxed": false,
-   "progress": 0.36
+   "progress": 0.365
   },
   {
    "id": "reviewer",
@@ -555,7 +555,7 @@
    "unit": "merged PRs",
    "format": null,
    "description": "Merged pull requests in repos you do not own",
-   "value": 65,
+   "value": 66,
    "tiers": [
     1,
     5,
@@ -565,7 +565,7 @@
    "level": 3,
    "next": 100,
    "maxed": false,
-   "progress": 0.65
+   "progress": 0.66
   },
   {
    "id": "quickdraw",
@@ -765,7 +765,7 @@
    "unit": "lines",
    "format": null,
    "description": "Lines of code you added",
-   "value": 325740,
+   "value": 433077,
    "tiers": [
     1000,
     10000,
@@ -779,7 +779,7 @@
    "level": 4,
    "next": 500000,
    "maxed": false,
-   "progress": 0.65148
+   "progress": 0.866154
   },
   {
    "id": "refactorer",
@@ -811,7 +811,7 @@
    "unit": "lines",
    "format": null,
    "description": "Lines of code you deleted",
-   "value": 17869,
+   "value": 23130,
    "tiers": [
     1000,
     5000,
@@ -824,7 +824,7 @@
    "level": 3,
    "next": 50000,
    "maxed": false,
-   "progress": 0.35738
+   "progress": 0.4626
   },
   {
    "id": "polyglot",
@@ -875,7 +875,7 @@
    "name": "Deep Diver",
    "group": "craft",
    "legendary": false,
-   "color": "#ff5c9a",
+   "color": "#ffd34e",
    "icon": {
     "rows": [
      ".....cc.....",
@@ -901,17 +901,17 @@
    "unit": "lines",
    "format": null,
    "description": "Estimated lines in your biggest language",
-   "value": 235589,
+   "value": 311714,
    "tiers": [
     10000,
     50000,
     100000,
     250000
    ],
-   "level": 3,
-   "next": 250000,
-   "maxed": false,
-   "progress": 0.942356
+   "level": 4,
+   "next": null,
+   "maxed": true,
+   "progress": 1
   },
   {
    "id": "repo-builder",
@@ -990,7 +990,7 @@
    "unit": "lines",
    "format": null,
    "description": "Lines you wrote yourself, without AI co-author",
-   "value": 114801,
+   "value": 158340,
    "tiers": [
     10000,
     50000,
@@ -1002,7 +1002,7 @@
    "level": 3,
    "next": 250000,
    "maxed": false,
-   "progress": 0.459204
+   "progress": 0.63336
   },
   {
    "id": "pair-programmer",
@@ -1036,7 +1036,7 @@
    "unit": "AI commits",
    "format": null,
    "description": "Commits with an AI co-author",
-   "value": 98,
+   "value": 126,
    "tiers": [
     10,
     50,
@@ -1046,7 +1046,7 @@
    "level": 2,
    "next": 250,
    "maxed": false,
-   "progress": 0.392
+   "progress": 0.504
   },
   {
    "id": "coding-time",
@@ -1124,7 +1124,7 @@
    "weight": 3,
    "unit": "session",
    "format": "hours",
-   "description": "Longest coding session without a break",
+   "description": "Longest coding session without a break (30 min without activity ends it, midnight does not)",
    "value": 3.553611111111111,
    "tiers": [
     4,
@@ -1416,14 +1416,14 @@
    "unit": "days",
    "format": null,
    "description": "A 365 day streak without a break",
-   "value": 13,
+   "value": 14,
    "tiers": [
     365
    ],
    "level": 0,
    "next": 365,
    "maxed": false,
-   "progress": 0.03561643835616438
+   "progress": 0.038356164383561646
   },
   {
    "id": "supernova",
@@ -1534,14 +1534,14 @@
    "unit": "maxed",
    "format": null,
    "description": "Every other achievement on its highest level",
-   "value": 2,
+   "value": 3,
    "tiers": [
     34
    ],
    "level": 0,
    "next": 34,
    "maxed": false,
-   "progress": 0.058823529411764705
+   "progress": 0.08823529411764706
   }
  ],
  "groups": {
